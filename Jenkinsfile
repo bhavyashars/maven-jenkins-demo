@@ -6,11 +6,6 @@ pipeline {
     }
 
     stages {
-        stage('Clone') {
-            steps {
-                git branch: 'main', url: 'https://github.com/bhavyashars/maven-jenkins-demo.git'
-            }
-        }
 
         stage('Build') {
             steps {
