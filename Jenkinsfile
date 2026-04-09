@@ -9,19 +9,19 @@ pipeline {
 
         stage('Build') {
             steps {
-                bat 'mvn clean compile'
+                bat 'cd maven-jenkins-demo && mvn clean compile'
             }
         }
 
         stage('Test') {
             steps {
-                bat 'mvn test'
+                bat 'cd maven-jenkins-demo && mvn test'
             }
         }
 
         stage('Package') {
             steps {
-                bat 'mvn package'
+                bat 'cd maven-jenkins-demo && mvn package'
             }
         }
     }
